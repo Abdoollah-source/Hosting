@@ -96,6 +96,21 @@ footer{background:var(--tint);padding:3rem 0;color:var(--soft)}
 .download-current{display:inline-flex;align-items:center;justify-content:center;min-height:2.8rem;padding:.65rem 1rem;border:1px solid var(--hot);border-radius:999px;background:var(--hot);color:#fff;text-decoration:none;font:600 .95rem Inter,sans-serif}
 .download-current:hover{filter:brightness(1.08)}
 .viewer-controls button{touch-action:manipulation}
+
+/* Fluid sizing follows the CSS viewport, including desktop browser zoom. */
+.wrap{width:min(72rem,calc(100% - clamp(1.5rem,6vw,3rem)))}
+.hero{padding-block:clamp(2.5rem,8vw,5rem) clamp(2rem,5vw,3rem)}
+h1{font-size:clamp(2.25rem,7.6vw,6.2rem)}
+.team{column-gap:clamp(.75rem,3vw,1.8rem);row-gap:.5rem}
+img,svg,video,canvas{max-width:100%}
+main,section,.body{min-width:0}
+@media(max-width:36rem){
+ .wrap{width:calc(100% - 1.5rem)}
+ .hero{min-height:auto;padding-block:3rem 2rem}
+ h1{font-size:clamp(2.15rem,10vw,3.4rem)}
+ .team{margin-top:2rem}
+ .viewer{width:calc(100% - 1.5rem)}
+}
 </style>
 </head>
 <body>
